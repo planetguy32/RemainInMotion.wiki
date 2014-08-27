@@ -31,6 +31,6 @@ These blocks don't fit neatly into the other categories.
 ## Items
 
 * Screwdriver
-* Crosspiece
-* Panel
-* Framework
+* [Crosspiece](https://github.com/planetguy32/RemainInMotion/wiki/Crafting-Materials)
+* [Panel](https://github.com/planetguy32/RemainInMotion/wiki/Crafting-Materials)
+* [Framework](https://github.com/planetguy32/RemainInMotion/wiki/Crafting-Materials)
