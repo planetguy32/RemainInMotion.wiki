@@ -7,26 +7,26 @@ The project was started out as Redstone in Motion by JAKJ of the Technic Pack fo
 ## Carriages
 
 These blocks are used to select the pattern of blocks to include. The types of carriages are:
-* Frame
-* Platform
-* Support
-* Structure
-* Template
+* [Frame](https://github.com/planetguy32/RemainInMotion/wiki/FrameCarriage)
+* [Platform](https://github.com/planetguy32/RemainInMotion/wiki/PlatformCarriage)
+* [Support](https://github.com/planetguy32/RemainInMotion/wiki/SupportCarriage)
+* [Structure](https://github.com/planetguy32/RemainInMotion/wiki/StructureCarriage)
+* [Template](https://github.com/planetguy32/RemainInMotion/wiki/TemplateCarriage)
 
 ## Drives
 
 These blocks are used to select the direction and properties of motion. The types are:
-* Engine
-* Motor
-* Controller
-* Translocator
-* Transduplicator
+* [Engine](https://github.com/planetguy32/RemainInMotion/wiki/CarriageEngine)
+* [Motor](https://github.com/planetguy32/RemainInMotion/wiki/CarriageMotor)
+* [Controller](https://github.com/planetguy32/RemainInMotion/wiki/CarriageController)
+* [Translocator](https://github.com/planetguy32/RemainInMotion/wiki/CarriageTranslocator)
+* [Transduplicator](https://github.com/planetguy32/RemainInMotion/wiki/CarriageTransduplicator)
 
 ## Weird blocks:
 
 These blocks don't fit neatly into the other categories.
-* Carriage Adaptor
-* Hollow Carriage
+* [Carriage Adaptor](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdaptor)
+* [Hollow Carriage](https://github.com/planetguy32/RemainInMotion/wiki/HollowCarriage)
 
 ## Items
 
