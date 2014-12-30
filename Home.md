@@ -12,6 +12,7 @@ These blocks are used to select the pattern of blocks to include. The types of c
 * [Support](https://github.com/planetguy32/RemainInMotion/wiki/SupportCarriage)
 * [Structure](https://github.com/planetguy32/RemainInMotion/wiki/StructureCarriage)
 * [Template](https://github.com/planetguy32/RemainInMotion/wiki/TemplateCarriage)
+* [Hollow](https://github.com/planetguy32/RemainInMotion/wiki/HollowCarriage)
 
 ## Drives
 
@@ -26,7 +27,6 @@ These blocks are used to select the direction and properties of motion. The type
 
 These blocks don't fit neatly into the other categories.
 * [Carriage Adaptor](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdaptor)
-* [Hollow Carriage](https://github.com/planetguy32/RemainInMotion/wiki/HollowCarriage)
 
 ## Items
 
