@@ -22,11 +22,11 @@ These blocks are used to select the direction and properties of motion. The type
 * [Controller](https://github.com/planetguy32/RemainInMotion/wiki/CarriageController)
 * [Translocator](https://github.com/planetguy32/RemainInMotion/wiki/CarriageTranslocator)
 * [Transduplicator](https://github.com/planetguy32/RemainInMotion/wiki/CarriageTransduplicator)
-
+* [Rotator](https://github.com/planetguy32/RemainInMotion/wiki/CarriageRotator)
 ## Weird blocks:
 
 These blocks don't fit neatly into the other categories.
-* [Carriage Adaptor](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdaptor)
+* [Carriage Adapter](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdapter)
 
 ## Items
 
