@@ -1,0 +1,1 @@
+When first placed and moved (or screwdrivered), the memory carriage selects blocks like a support carriage - every non-blacklisted block adjacent to a block being moved or itself. After its first move, it remembers the blocks it selected and will move only them, like a patterned template carriage does.
