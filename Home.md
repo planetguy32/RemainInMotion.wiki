@@ -12,6 +12,7 @@ These blocks are used to select the pattern of blocks to include. The types of c
 * [Support](https://github.com/planetguy32/RemainInMotion/wiki/SupportCarriage)
 * [Structure](https://github.com/planetguy32/RemainInMotion/wiki/StructureCarriage)
 * [Template](https://github.com/planetguy32/RemainInMotion/wiki/TemplateCarriage)
+* [Memory](https://github.com/planetguy32/RemainInMotion/wiki/MemoryCarriage)
 * [Hollow](https://github.com/planetguy32/RemainInMotion/wiki/HollowCarriage)
 
 ## Drives
