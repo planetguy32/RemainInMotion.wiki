@@ -6,6 +6,6 @@ Carriage controllers move carriages under ComputerCraft (or OpenComputers, if CC
    1. The energy stored
    2. Whether the last move command succeeded
    3. If the last move failed, a human-readable error message
-   4, 5, 6. If the last move failed due to obstruction, the coordinates of the obstruction
+   4. If the last move failed due to obstruction, the X, Y and Z coordinates of the obstruction (as 4th, 5th and 6th elements).
 
 They are crafted by surrounding a carriage motor with 8 redstone repeaters.
