@@ -25,10 +25,11 @@ These blocks are used to select the direction and properties of motion. The type
 * [Transduplicator](https://github.com/planetguy32/RemainInMotion/wiki/CarriageTransduplicator)
 * [Rotator](https://github.com/planetguy32/RemainInMotion/wiki/CarriageRotator)
 
-## Weird blocks:
+## Misc:
 
-These blocks don't fit neatly into the other categories.
 * [Carriage Adapter](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdapter)
+* [FMP Microblock Carriage](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdapter)
+* [BuildCraft Facade Carriage](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdapter)
 
 ## Items
 
