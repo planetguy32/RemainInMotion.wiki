@@ -28,7 +28,7 @@ These blocks are used to select the direction and properties of motion. The type
 ## Misc:
 
 * [Carriage Adapter](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdapter)
-* [FMP Microblock Carriage](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdapter)
+* [FMP Microblock Carriage](https://github.com/planetguy32/RemainInMotion/wiki/HollowCarriage)
 * [BuildCraft Facade Carriage](https://github.com/planetguy32/RemainInMotion/wiki/CarriageAdapter)
 
 ## Items
